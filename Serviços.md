@@ -6,7 +6,7 @@ Na primeira abordagem de modelagem, acabamos obtendo um sistema muito complexo, 
 Dessa forma criamos os serviços. Um serviço implementa justamente uma funcionalidade básica de um jogo que é utilizada por várias outras partes, e podendo e fazendo sentido existir apenas um objeto para realizá-lo. Decidimos então que deveria existir os seguintes serviços:
 
 ### Como fazer as imagens saírem das entidade e chegarem na tela
-*  ResourceService - responsável por fornecer recursos existentes em disco. Definimos dois tipos de recursos: imagem e áudio, mas apenas o primeiro foi implementado
+*  ResourceService - responsável por fornecer recursos existentes em disco. Definimos dois tipos de recursos: imagem e áudio, mas apenas o primeiro foi implementado. Induz o uso do padrão de projeto [Flyweight](https://refactoring.guru/pt-br/design-patterns/flyweight) para otimizar o uso de memória
 * ImageOutputService - responsável por receber imagens e mostrá-las na saída
 ### Como fazer uma entidade encontrar outra e atacar?
 * EntityStoreService - responsável por armazenar e localizar entidades
@@ -15,7 +15,7 @@ Dessa forma criamos os serviços. Um serviço implementa justamente uma funciona
 ### Como fazer um comando do teclado/controle chegar a uma entidade?
 * KeyInputService - responsável por ler um controlador de teclas digitais, como um teclado ou um controle
 ### Outros serviços definidos
-*EntityRunnerService - responsável por executar as entidades
+* EntityRunnerService - responsável por executar as entidades
 * MenuService - responsável por mostrar um menu com botões
 * LogService - responsável por gerenciar um logging dos serviços
 
