@@ -1,4 +1,4 @@
-"Entities" representam os entes que compõem um jogo. Podem ser personagens jogáveis, NPCs, plataformas, baús, praticamente tudo que aparece diretamente na tela. Podem possuir comportamentos específicos, que são encapsulados e executados com um simples "run". Para especificar se uma entidade pode ou não realizar um comportamento, utilizamos interfaces.
+"Entidades" representam os entes que compõem um jogo. Podem ser personagens jogáveis, NPCs, plataformas, baús, praticamente tudo que aparece diretamente na tela. Podem possuir comportamentos específicos, que são encapsulados e executados com um simples "run". Para especificar se uma entidade pode ou não realizar um comportamento, utilizamos interfaces.
 Foi basicamente a primeira classe a ser criada, e podemos dizer que as outras foram criadas ao redor dela.
 
 # Por que uma classe e não uma interface
