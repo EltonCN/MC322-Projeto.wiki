@@ -1,0 +1,1 @@
+Aqui se encontram explicações das estruturas criadas e decisões tomadas durante o projeto. Existe também a [documentação](https://eltoncn.github.io/MC322-Projeto/html/index.html), que contém a definição e explicação detalhada de cada Classe/Interface/Enumeração, atributo e método
