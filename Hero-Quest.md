@@ -1,1 +1,1 @@
-AAAAA
+O objetivo central desse projeto, o pacote `heroquest` implementa um jogo de rpg inspirado no jogo homônimo, "[Hero Quest](https://en.wikipedia.org/wiki/HeroQuest)". Nele, o jogador controla um dos heróis em uma aventura por uma dungeon, onde deve derrotar todos os malignos monstros do mago Mocar.
