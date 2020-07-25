@@ -1,1 +1,1 @@
-Projeto da matéria de graduação "MC322 - Programação Orientada a Objetos", 1º semestre de 2020, Prof. Dr. Leonardo Montecchi. Desenvolvido Elton Cardoso do Nascimento, Lucas Otávio e Thiago Danilo Lacerda, sob a licença 
+Desenvolvido Elton Cardoso do Nascimento, Lucas Otávio e Thiago Danilo Lacerda, sob a licença . Projeto da matéria de graduação "MC322 - Programação Orientada a Objetos", 1º semestre de 2020, Prof. Dr. Leonardo Montecchi. 
