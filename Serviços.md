@@ -19,7 +19,7 @@ Dessa forma criamos os serviços. Um serviço implementa justamente uma funciona
 * MenuService - responsável por mostrar um menu com botões
 * LogService - responsável por gerenciar um logging dos serviços
 
-Cada um desses tipos de serviço foi definido utilizando interfaces. Dessa forma, uma classe que utiliza um serviço não depende de sua implementação, e com o gerenciador de serviços não chega nem a saber diretamente qual classe o implementa.
+Cada um desses tipos de serviço foi definido utilizando interfaces. Dessa forma, uma classe que utiliza um serviço não depende de sua implementação (porém pode necessitar de interfaces específicas da implementação para funcionar corretamente, como RunnableTurn), e com o gerenciador de serviços não chega nem a saber diretamente qual classe o implementa.
 
 # Serviços nulos
 Para facilitar a implementação e testes de códigos, cada serviço possui sua versão nula, que, como é de se esperar, não realiza nenhuma operação em seus métodos
