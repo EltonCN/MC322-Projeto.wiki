@@ -1,0 +1,1 @@
+Componentes, como os serviços, também realizam operações básicas para jogos. Porém, diferente deles, não são únicos, representam uma extensão de uma entidade (como uma área de alcance), e facilitam acessos rotineiros aos serviços (como verificar quais entidades estão dentro do alcance, que precisa acessar o armazenador de entidades)
