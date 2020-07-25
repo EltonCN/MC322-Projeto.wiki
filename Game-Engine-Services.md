@@ -30,7 +30,8 @@ O pacote também define algumas implementações úteis para cada serviço, send
 * TurnEntityRunnerService: implementa o serviço "EntityRunnerService", e executa as entidades em turnos
 * SpartialEntityStoreService: implementa o serviço "EntityStoreService", e armazena as entidades utilizando tuplas "(posição x,posição  y, entidade)"
 * PrototypeStageCreatorService: implementa o serviço "StageCreatorService", e utiliza para a criação protótipos de estágio, que permitem salvar um conjunto de protótipos de entidade a serem instanciadas e salvar o estado atual do jogo; e protótipos de entidade, que instanciam as entidades utilizando reflexão.
-* _**COLOCAR OS SERVIÇOS DE TECLADO**_
+* ScannerInputService: implementa o serviço "KeyInputService", e utiliza um Scanner para extrair comandos digitados no terminal
+* KeyboardInputService: implementa o serviço "KeyInputService", e utiliza "KeyEvents" para extrair teclas pressionadas do teclado a partir de sua requisição
 * ImageResourceService: implementa o serviço "ResourceService", e é capaz apenas de carregar imagens do disco
 * SwingScreen: implementa os serviços "MenuService" e "ImageOutputService", utiliza a biblioteca "Swing" para isso
 * TerminalLogService: implementa o serviço "LogService", e utiliza o terminal para mostrar as mensagens
