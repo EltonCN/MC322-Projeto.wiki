@@ -24,6 +24,17 @@ Cada um desses tipos de serviço foi definido utilizando interfaces. Dessa forma
 # Serviços nulos
 Para facilitar a implementação e testes de códigos, cada serviço possui sua versão nula, que, como é de se esperar, não realiza nenhuma operação em seus métodos
 
+# Implementações utilizadas
+O pacote também define algumas implementações úteis para cada serviço, sendo eles:
+
+* TurnEntityRunnerService: implementa o serviço "EntityRunnerService", e executa as entidades em turnos
+* SpartialEntityStoreService: implementa o serviço "EntityStoreService", e armazena as entidades utilizando tuplas "(posição x,posição  y, entidade)"
+* PrototypeStageCreatorService: implementa o serviço "StageCreatorService", e utiliza para a criação protótipos de estágio, que permitem salvar um conjunto de protótipos de entidade a serem instanciadas e salvar o estado atual do jogo; e protótipos de entidade, que instanciam as entidades utilizando reflexão.
+* _**COLOCAR OS SERVIÇOS DE TECLADO**_
+* ImageResourceService: implementa o serviço "ResourceService", e é capaz apenas de carregar imagens do disco
+* SwingScreen: implementa os serviços "MenuService" e "ImageOutputService", utiliza a biblioteca "Swing" para isso
+* TerminalLogService: implementa o serviço "LogService", e utiliza o terminal para mostrar as mensagens
+
 # Gerenciador de Serviços
 
 Como os serviços devem ser facilmente acessados, e únicos, criamos o gerenciador de serviços. Sua principal função é armazenar as referências para os serviços e fornece-los a quem precisar. Para isso, foi criado utilizando o padrão "[Singleton](https://refactoring.guru/pt-br/design-patterns/singleton)", porém com a diferença de possuir um método `defineServiceManager()` capaz de alterar qual a instância a ser utilizada, caso algum desenvolvedor de um jogo decida que precisa de uma implementação especializada dele. 
