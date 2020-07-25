@@ -1,0 +1,3 @@
+Muitas vezes nos encontramos em uma situação em que várias entidades podem realizar a mesma ação, como lançar uma bola de fogo ou se movimentar usando o dado. Considerando que itens também podem implementar algumas ações semelhantes, são muitos lugares em que as mesma ações são executadas. Para facilitar a implementação sem precisar replicar o mesmo método, ou criar vários métodos em uma super classe que podem não ser executados, e ainda replicar esses métodos em itens, criamos as ações.
+
+Elas representam exatamente o que significam: ações que são executadas por alguma entidade. Para isso, recebem a entidade que executa a ação, chamada de "origem" da ação, e realiza suas operações. 
