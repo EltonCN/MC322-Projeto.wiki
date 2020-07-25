@@ -33,7 +33,9 @@ O pacote também define algumas implementações úteis para cada serviço, send
 * ScannerInputService: implementa o serviço "KeyInputService", e utiliza um Scanner para extrair comandos digitados no terminal
 * KeyboardInputService: implementa o serviço "KeyInputService", e utiliza "KeyEvents" para extrair teclas pressionadas do teclado a partir de sua requisição
 * ImageResourceService: implementa o serviço "ResourceService", e é capaz apenas de carregar imagens do disco
+* StringImageResourceService: implementa o serviço "ResourceService", porém com strings representando as imagens para possibilitar testes enquanto o serviço com imagens em si não tinha sido implementado
 * SwingScreen: implementa os serviços "MenuService" e "ImageOutputService", utiliza a biblioteca "Swing" para isso
+* StringImageResourceService: implementa o serviço "ImageOutputService", porém com strings representando as imagens para possibilitar testes enquanto o serviço com imagens em si não tinha sido implementado
 * TerminalLogService: implementa o serviço "LogService", e utiliza o terminal para mostrar as mensagens
 
 # Gerenciador de Serviços
