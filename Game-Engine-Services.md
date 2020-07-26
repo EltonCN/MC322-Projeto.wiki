@@ -15,7 +15,7 @@ Dessa forma criamos os serviços. Um serviço implementa justamente uma funciona
 ### Como fazer um comando do teclado/controle chegar a uma entidade?
 * KeyInputService - responsável por ler um controlador de teclas digitais, como um teclado ou um controle
 ### Outros serviços definidos
-* EntityRunnerService - responsável por executar as entidades
+* GameRunnerService - responsável por executar o laço principal do jogo. Originalmente se chamou "EntityRunnerService", executando apenas as entidades. Porém, quando percebemos que seria preciso atualizar a tela enquanto as entidades executavam seus turnos, alteramos para "GameRunner"
 * MenuService - responsável por mostrar um menu com botões
 * LogService - responsável por gerenciar um logging dos serviços
 
@@ -27,7 +27,7 @@ Para facilitar a implementação e testes de códigos, cada serviço possui sua 
 # Implementações utilizadas
 O pacote também define algumas implementações úteis para cada serviço, sendo eles:
 
-* TurnEntityRunnerService: implementa o serviço "EntityRunnerService", e executa as entidades em turnos
+* TurnGameRunnerService: implementa o serviço "EntityRunnerService", e executa o jogo com as entidades possuindo turnos
 * SpartialEntityStoreService: implementa o serviço "EntityStoreService", e armazena as entidades utilizando tuplas "(posição x,posição  y, entidade)"
 * PrototypeStageCreatorService: implementa o serviço "StageCreatorService", e utiliza para a criação protótipos de estágio, que permitem salvar um conjunto de protótipos de entidade a serem instanciadas e salvar o estado atual do jogo; e protótipos de entidade, que instanciam as entidades utilizando reflexão.
 * ScannerInputService: implementa o serviço "KeyInputService", e utiliza um Scanner para extrair comandos digitados no terminal
