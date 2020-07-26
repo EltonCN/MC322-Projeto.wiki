@@ -7,5 +7,8 @@ As probabilidades de geração de entidades para estágios aleatórios são:
 |**Tipo de Entidade**|**Sala**|**Corredor**|Detalhes |
 |-|-|-|-|
 |Inimigo         | Sempre gera 2d6   | Gera 1d6 com 35% de chance |
-|Spawner de armadilha ou tesouro| 20% | 5% |Se gerado, tenta gerar mais uma vez com a mesma probabilidade|
-|Estátua|40%| 30% | Se gerado, tenta gerar mais uma vez com a mesma probabilidade| 
+|Spawner de monstro, tesouro| 20% | 5% |Se gerado, tenta gerar mais uma vez com a mesma probabilidade|
+|Armadilha|20%|20%|Se gerado, tenta gerar mais uma vez com a mesma probabilidade|
+|Estátua|40%| 30% | Se gerado, tenta gerar mais uma vez com a mesma probabilidade|
+
+Ainda não foram implementados métodos para evitar que estátuas barrem o caminho do jogador
