@@ -2,3 +2,10 @@ A geração de estágios no Hero Quest funciona tanto de forma aleatória, quant
 
 ![Diagrama de Salas do Hero Quest](./Imagens/DiagramaSalas.png)
 
+As probabilidades de geração de entidades para estágios aleatórios são:
+
+|**Tipo de Entidade**|**Sala**|**Corredor**|Detalhes |
+|-|-|-|-|
+|Inimigo         | Sempre gera 2d6   | Gera 1d6 com 10% de chance |
+|Spawner de armadilha ou tesouro| 20% | 5% |Se gerado, tenta gerar mais uma vez com a mesma probabilidade|
+|
