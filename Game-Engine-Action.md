@@ -8,4 +8,4 @@ Elas representam exatamente o que significam: ações que são executadas por al
 *  ChaseMovement: Move-se na direção do jogador, desde que não haja entidades o impedindo. Um possível aprimoramento dele seria implementar o BFS.
 *  RandomChaseMovement: executa RamdomMovement, a menos que haja entidades que ele possa atacar perto
 
-###Attack e Cure são interfaces que interferem na vida de criaturas
+### Attack e Cure são interfaces que interferem na vida de criaturas
