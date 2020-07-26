@@ -3,7 +3,7 @@ Muitas vezes nos encontramos em uma situação em que várias entidades podem re
 Elas representam exatamente o que significam: ações que são executadas por alguma entidade. Para isso, recebem a entidade que executa a ação, chamada de "origem" da ação, e realiza suas operações. 
 
 ### Movement controla um padrão de movimentação
-*  DiceMovement: Joga um dado D6 e relaciona o input do jogador a um movimento — norte ('w'), sul ('s'), oeste ('a') e leste('d') — até ele informar que não deseja se mover mais — quit ('q');
+*  DiceMovement: Joga um dado D6 e relaciona o input do jogador a um movimento — norte ('w'), oeste ('a'), sul ('s') e leste('d') — até ele informar que não deseja se mover mais — quit ('q');
 *  RandomMovement: Movimento aleatório para uma de quatro direções, se possível;
 *  ChaseMovement: Move-se na direção do jogador, desde que não haja entidades o impedindo. Um possível aprimoramento dele seria implementar o BFS.
 *  RandomChaseMovement: executa RamdomMovement, a menos que haja entidades que ele possa atacar perto
