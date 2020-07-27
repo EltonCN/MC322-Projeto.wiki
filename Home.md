@@ -4,7 +4,7 @@ O projeto foi divido em duas partes/pacotes: a Game Engine, que implementa uma p
 
 Os diagramas UML podem ser encontrados na pasta UML.
 
-![Diagrama de Salas do Hero Quest](./Imagens/Versão6.png)
+![Diagrama UML](./Imagens/UMK.png)
 
 
 **Atenção:** caso você esteja vendo a versão PDF, existe a [versão web mais amigável](https://github.com/EltonCN/MC322-Projeto/wiki)
