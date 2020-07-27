@@ -4,6 +4,9 @@ O projeto foi divido em duas partes/pacotes: a Game Engine, que implementa uma p
 
 Os diagramas UML podem ser encontrados na pasta UML.
 
+![Diagrama de Salas do Hero Quest](./Imagens/Versão6.png)
+
+
 **Atenção:** caso você esteja vendo a versão PDF, existe a [versão web mais amigável](https://github.com/EltonCN/MC322-Projeto/wiki)
 
 >Desenvolvido por Elton Cardoso do Nascimento, Lucas Otávio Nascimento de Araújo e Thiago Danilo Silva De Lacerda, sob a licença MIT. Projeto da matéria "MC322 - Programação Orientada a Objetos" da graduação em Engenharia de Computação, oferecida na Universidade Estadual de Campinas no 1º semestre de 2020 pelo Prof. Dr. Leonardo Montecchi.
