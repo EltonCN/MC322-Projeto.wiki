@@ -9,4 +9,4 @@
 * [Hero Quest](./Hero-Quest)
   * [Extensões e Implementações](./Hero-Quest-Extends-e-Implements)
   * [Geração de estágios](./Hero-Quest-Stage-Generation)
-  * [Visão] (./Hero-Quest-Vision)
+  * [Visão](./Hero-Quest-Vision)
