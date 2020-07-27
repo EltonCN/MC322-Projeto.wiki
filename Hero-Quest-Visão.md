@@ -1,0 +1,3 @@
+Implementamos um ocultamento das posições onde o jogador ainda não viu, e que existem entidades obstruindo elas. Setamos um ângulo de visão de 30º, e uma distância que não o permite ver toda a tela a partir de um canto dela.
+
+Isso foi efetuado inserindo imagens pretas nas posições não visíveis, que são verificadas verificando quais entidades estão dentro de uma área de visão (setor circular) partindo da entidade com ângulo 30º, e gerando outros setores circulares nas poses das entidades obstruidoras de luz dentro desse setor. Depois, ele verifica quais quadrados da tela que são visíveis pela área de visão do jogador, e caso não seja obstruída por algum setor circular gerado pelas outras entidades, define esse bloco como visualizado
