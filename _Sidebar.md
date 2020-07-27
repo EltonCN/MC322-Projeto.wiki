@@ -1,4 +1,5 @@
 * [Home](./Home)
+* [Executando o jogo](./Executando-o-jogo)
 * [Game Engine](./Game-Engine)
   * [Entidades](./Game-Engine-Entidades)
   * [Serviços](./Game-Engine-Services)
